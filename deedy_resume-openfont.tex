@@ -1,0 +1,255 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Deedy - One Page Two Column Resume
+% LaTeX Template
+% Version 1.1 (30/4/2014)
+%
+% Original author:
+% Debarghya Das (http://debarghyadas.com)
+%
+% Original repository:
+% https://github.com/deedydas/Deedy-Resume
+%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+%
+% This template uses several fonts not included with Windows/Linux by
+% default. If you get compilation errors saying a font is missing, find the line
+% on which the font is used and either change it to a font included with your
+% operating system or comment the line out to use the default font.
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 
+% TODO:
+% 1. Integrate biber/bibtex for article citation under publications.
+% 2. Figure out a smoother way for the document to flow onto the next page.
+% 3. Add styling information for a "Projects/Hacks" section.
+% 4. Add location/address information
+% 5. Merge OpenFont and MacFonts as a single sty with options.
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CHANGELOG:
+% v1.1:
+% 1. Fixed several compilation bugs with \renewcommand
+% 2. Got Open-source fonts (Windows/Linux support)
+% 3. Added Last Updated
+% 4. Move Title styling into .sty
+% 5. Commented .sty file.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Known Issues:
+% 1. Overflows onto second page if any column's contents are more than the
+% vertical limit
+% 2. Hacky space on the first bullet point on the second column.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{deedy-resume-openfont}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     TITLE NAME
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\namesection{\fontspec{SF Pro Display Bold}杨熙承}{| xicheng Yang}{ \urlstyle{same}\url{https://github.com/naasi-lf} \\
+\href{mailto:naasi0306@163.com}{naasi0306@163.com} | +86-188-6097-8860
+}
+
+%%%% 利用tikz来定位照片，部分招聘单位可能需要”以貌取人”
+\begin{tikzpicture}[remember picture, overlay]
+  \node[anchor = north west] at ($(current page.north west)+(+1cm,0cm)$) {\includegraphics[height=3.2cm]{cv}};
+\end{tikzpicture}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN ONE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.33\textwidth} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% ~\\
+% ~\\
+
+\section{教育背景} 
+
+\subsection{本科生涯}
+\descript{常州工学院，软件工程专业}
+\location{2022.09-2026.06}
+\location{GPA:\textbf{\Large 3.97} | 专业第一}
+\location{计算机协会，社长}
+\sectionsep
+\subsection{研究生计划}
+\descript{杭州电子科技大学}
+\descript{085405, 软件工程专硕}
+\location{政治(67),英语(54),数一(107),408(101)}
+\location{总分329}
+\location{目标方向：大模型,智能体,具身智能}
+\location{目标计划：夯实基础，注重实践。争取发表顶刊/顶会系统级科研成果}
+\sectionsep
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     LINKS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{链接} 
+GitHub://  \href{https://github.com/naasi-lf}{\custombold{github.com/naasi-lf}} \\
+Blog://  \href{https://www.naasi.online}{\custombold{naasi.online}} \\
+% 知乎:// \href{https://www.zhihu.com/people/fuujiro/activities}{\custombold{fuujiro}} \\
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     COURSEWORK
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{自我介绍}
+% \subsection{应聘 \quad 后端开发实习生}
+% \quad \\
+% 我热爱编程 \\
+% 熟悉C/C++语言 \\
+% 理解Linux/Unix系统并熟练使用 \\
+% 掌握Redis及数据库原理 \\
+% 热衷于学习新技术 \\
+% 对开源项目充满极大热情 \\
+% 希望成为一名优秀的软件工程师 \\
+% \sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{专业技能}
+\location{编程基础}
+\textbullet{} \textbf{Python} \textbullet{} \textbf{C/C++}  \textbullet{} Ts/Js \textbullet{} Go \\
+\location{人工智能}
+\textbullet{} \textbf{PyTorch} \textbullet{} 机器学习 \textbullet{} 深度学习\\
+\location{数据库}
+\textbullet{} PostgreSQL \textbullet{} MongoDB \textbullet{} Redis  \\
+\location{系统部署}
+\textbullet{} \textbf{Linux} \textbullet{} \textbf{Docker} \textbullet{} Git \textbullet{} Nginx \\
+\location{文档技能}
+\textbullet{}  \LaTeX  \textbullet{} Typst \\
+\footnotesize{\textit{* 注：本科院校官方 \LaTeX 学术模板由本人参与制作并开源维护 \href{https://github.com/934470467/cit-scie-thesis-latex
+}{\textbf{cit-scie-thesis-latex}}} }
+% \sectionsep
+\sectionsep
+
+\section{核心课程}
+\location{高等数学 (97)}
+\location{操作系统 (95)}
+\location{人工智能 (94)}
+\location{分布式系统 (94)}
+\location{计算机网络 (94)}
+\location{数据结构 (94)}
+\location{Java、C 程序设计 (94)}
+\location{面向对象程序设计 (94)}
+\location{离散数学 (93)}
+\location{软件工程 (92)}
+\location{计算机组成原理 (89)}
+\location{数据库 (86)}
+\location{大数据 (84)}
+\sectionsep
+
+{
+\color{primary}\fontspec[Path = fonts/lato/]{Lato-LigIta}\fontsize{10pt}{12pt}\selectfont
+"Stay Hungry, Stay Foolish."
+}
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN TWO
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{minipage} 
+\hfill
+\begin{minipage}[t]{0.66\textwidth} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     RESEARCH
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{个人项目}
+\sectionsep
+\runsubsection{\href{}{{自适应面试智能体应用}}}
+\location{| Next.js, LLM , TS/JS}
+\textbullet\ 基于大语言模型的模拟面试平台, 使用Gemini Live实现实时低延迟语音交互。\\
+\textbullet\ 使用 Neo4j 图数据库构建自适应知识图谱， 动态更新迭代用户的知识点掌握度。\\
+\textbullet\ 通过 智能体编排实现面试流程的自动化， 包括问题生成、简历解析和技能评估。\\
+\textbullet\ 引入 ChromaDB 搭建 RAG 系统，根据用户面试信息实现针对知识库的提问。\\ 
+\textbullet\ 设计 Multi-Agent 多智能体协同评估架构，显著降低单一模型评估的主观偏差，提升面试结果的客观性与可靠性。
+\sectionsep
+
+\runsubsection{\href{}{{LLaMA 核心架构与分布式训练系统全量复现}}}
+\location{| Python, PyTorch, Triton}                                          
+                                                                              
+  \textbullet\ 弃用高层封装模块，原生从零实现 Decoder-only Transformer，        
+  含 RoPE、SwiGLU、RMSNorm、Softmax                                  
+  与因果多头自注意力，支持自回归生成。\\                                        
+  \textbullet\ 独立实现 BPE 分词器训练、含修正的 AdamW 优化器及余弦退火学习率调度。\\         
+  \textbullet\ 基于 Triton 编写 FlashAttention-2 ，利用分块计算与在线
+   Softmax 将注意力显存开销从 $O(N^2)$ 降至 $O(N)$；                            
+  反向传播重计算注意力权重，避免存储完整矩阵。\\
+  \textbullet\ 实现逐参数异步和分桶两种 DDP 梯度同步策略，引入 ZeRO-1 优化器状态 Round-Robin 分片，将每卡优化器内存降至 $1/N$。         
+  \sectionsep    
+
+\runsubsection{\href{}{基于微内核的智能体运行时系统}}
+\location{毕业设计 | 进行中 | Python, Rust}
+\textbullet\ 将 Agent 能力统一抽象为四类 Syscall（LLM/Memory/Storage/Tool）。\\
+\textbullet\ 采用四类队列FIFO调度，队列间并发；队列内冲突串行与无冲突并发。\\
+\textbullet\ 统一文件读写等操作、Redis 版本记录与回滚，以及文件级语义检索。\\
+\textbullet\ 统一管理三类 provider（local / MCP / skills），支持结构化调用。\\
+\textbullet\ 采用会话级状态快照 + 向量化长期记忆（项目级/全局），并在关键时刻触发上下文压缩。
+
+\sectionsep
+\section{论文经历}
+\sectionsep
+\runsubsection{DEB: Dynamic enhanced binning framework}
+\descript{2025.08 – 2026.01 | 共同第一作者(导师第一,本人第二) | \textbf{唯一通讯作者} | 已录用 }
+\location{SCI 计算机科学类 中科院二区 Top | \textit{Neurocomputing} (IF: 6.5) }
+\location{ DOI: \href{https://doi.org/10.1016/j.neucom.2026.133033}{10.1016/j.neucom.2026.133033} }
+\textbullet\ 针对线性模型无法捕捉非线性模式、而集成树模型不可解释的核心矛盾，提出结构化白盒建模框架 DEB，在工业数据集上以 $R^2 \approx 0.93$ 逼近 XGBoost（$0.98$），同时实现推理加速 3 倍、训练吞吐提升 8.8 倍、结构复杂度降低 32 倍。\\
+\textbullet\ 高斯核软分箱建模局部非线性，多项式扩展捕捉全局趋势，交互项引入逐区间局部斜率，使线性模型具备逼近分段线性函数的能力。\\
+\textbullet\ 提出基于信号先验的自适应正则化策略，针对稀疏表格数据与稠密周期信号分别配置 ElasticNet 与 Ridge 求解器，有效解决高维扩展导致的条件数爆炸问题。\\
+\textbullet\ 集成轻量贝叶斯优化引擎，在分箱数与多项式阶数构成的低维高敏感空间中实现自动寻优，收敛速度较网格搜索提升 13.6 倍。
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SOCIETIES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{荣誉奖项}
+% \sectionsep
+\begin{tabular}{rlll}
+2025 & \textbf{\large 国家奖学金} & 中华人民共和国教育部 & 国级 \\
+2025 & \textbf{银奖} & 中国大学生计算机设计大赛（AI赛道） & 国赛\\
+2025 & \textbf{铜奖/一等奖} & 蓝桥杯全国软件和信息技术专业人才大赛（C++赛道） & 国赛\\
+2024 & \textbf{二等奖} & 全国大学生数学建模竞赛 & 省级\\
+2025 & \textbf{一等奖} & 江苏省高等学校高等数学竞赛 & 省级\\
+2024 & \textbf{银奖} & 中国大学生计算机设计大赛（大数据赛道） & 国赛\\
+2023 & \textbf{Silver} & Asia-Pacific Mathematical Contest in Modeling (APMCM) & 国际\\
+2025 & \textbf{银奖} & 挑战杯全国大学生课外学术科技作品竞赛 & 国赛\\
+\end{tabular}
+% \section{interests} 
+
+% \textbullet{} Reading\\
+% \textbullet{} Tech savvying\\
+% \textbullet{} Sports e.g. Cricket, Football\\
+% \sectionsep
+
+\end{minipage} 
+\end{document}
